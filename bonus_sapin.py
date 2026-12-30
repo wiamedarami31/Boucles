@@ -1,0 +1,1 @@
+hauteur = int(input("Hauteur : "))
